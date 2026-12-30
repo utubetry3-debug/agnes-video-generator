@@ -321,7 +321,7 @@ async def _save_upload_file(
 _MAX_PLATE_IMAGES = 2
 
 
-async def _count_uploads(uploads) -> int:
+def _count_uploads(uploads) -> int:
     """统计真正带文件名的上传数量（容忍 FastAPI 的 ``File(...)`` 默认标记对象）。"""
     if not isinstance(uploads, (list, tuple)):
         return 0
